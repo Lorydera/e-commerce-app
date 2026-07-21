@@ -16,7 +16,6 @@ export default function SignUp() {
   const { values, errors, touched, submitting, submitError, handleChange, handleBlur, handleSubmit } =
     useForm({ name: "", email: "", password: "" }, schema, async (vals) => {
       const ok = await signUp(vals.email, vals.password);
-      // Per spec: on successful sign up, show the Login screen.
       if (ok) navigate("/login", { replace: true });
     });
 

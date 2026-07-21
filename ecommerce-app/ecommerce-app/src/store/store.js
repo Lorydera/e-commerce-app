@@ -12,9 +12,6 @@ export const store = configureStore({
   middleware: (getDefaultMiddleware) =>
     getDefaultMiddleware({
       serializableCheck: {
-        // Firebase user objects carry non-serializable internals; we only
-        // ever store the plain { uid, email } shape, but keep this narrow
-        // ignore in case a raw user object slips through during dev.
         ignoredActions: ["auth/setUser"],
       },
     }),

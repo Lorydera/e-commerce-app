@@ -3,6 +3,7 @@ import { useParams, Link } from "react-router-dom";
 import { useDispatch, useSelector } from "react-redux";
 import { products } from "../data/products";
 import { Toggle } from "../components/Toggle";
+import ProductCard from "../components/ProductCard";
 import { addToCart } from "../store/slices/cartSlice";
 import { addToWishlist, removeFromWishlist } from "../store/slices/wishlistSlice";
 
@@ -33,6 +34,11 @@ export default function ProductDetails() {
   const colors = product.colors || defaultColors;
   const sizes = product.sizes || defaultSizes;
   const thumbnails = Array.from({ length: 5 }, () => product.image);
+
+  const relatedIds = ["p1", "p2", "p3", "p4"];
+  const relatedProducts = relatedIds
+    .map((relatedId) => products.find((p) => p.id === relatedId))
+    .filter(Boolean);
 
   return (
     <div className="max-w-6xl mx-auto px-4 sm:px-6 py-8">
@@ -184,6 +190,32 @@ export default function ProductDetails() {
           </div>
         </div>
       </div>
+
+      {/* Related Item — same section styling as the Flash Sales section on Home. */}
+      {relatedProducts.length > 0 && (
+        <section className="py-16 mt-8 border-t border-black/10">
+          <div className="flex items-end justify-between flex-wrap gap-6 mb-8">
+            <div className="flex items-center gap-4">
+              <span className="w-5 h-10 bg-brand rounded-sm" />
+              <h2 className="text-2xl sm:text-3xl font-semibold">Related Item</h2>
+            </div>
+            <div className="flex gap-2">
+              <button aria-label="Previous" className="w-9 h-9 rounded-full bg-gray-100 flex items-center justify-center">
+                &larr;
+              </button>
+              <button aria-label="Next" className="w-9 h-9 rounded-full bg-gray-100 flex items-center justify-center">
+                &rarr;
+              </button>
+            </div>
+          </div>
+
+          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-x-6 gap-y-10">
+            {relatedProducts.map((p) => (
+              <ProductCard key={p.id} product={p} />
+            ))}
+          </div>
+        </section>
+      )}
     </div>
   );
 }

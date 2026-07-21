@@ -9,16 +9,6 @@ import {
 import { auth } from "../firebase";
 import { setUser, setAuthError } from "../store/slices/authSlice";
 
-/**
- * useAuth — the single place in the app that talks to Firebase Auth.
- *
- * Sign Up and Log In screens both consume this hook instead of calling
- * Firebase directly. It keeps a live subscription to Firebase's auth
- * state (so refreshing the page doesn't lose the session), mirrors that
- * state into Redux so the rest of the app (e.g. the withAuth HOC) can
- * read it without importing Firebase, and exposes a small, predictable
- * API: { user, signUp, logIn, logOut, loading, error }.
- */
 export function useAuth() {
   const dispatch = useDispatch();
   const user = useSelector((state) => state.auth.user);

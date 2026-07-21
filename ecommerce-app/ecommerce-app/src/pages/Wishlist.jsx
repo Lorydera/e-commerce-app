@@ -9,7 +9,6 @@ import trashIcon from "../assets/icons/trash.svg";
 function Wishlist() {
   const items = useSelector((s) => s.wishlist.items);
   // TODO: point this at whatever slice/selector holds your recommended
-  // products — this is a guess based on the Figma "Just For You" section.
   const recommended = useSelector((s) => s.products?.recommended ?? []);
   const dispatch = useDispatch();
 

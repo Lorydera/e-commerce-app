@@ -1,4 +1,4 @@
-# Shopfront — Full E-Commerce Website
+# Exclusive — Full E-Commerce Website
 
 Built for KodeCamp 6.0 Stage 6 (Advanced Component Patterns). Replicates the
 "Full E-Commerce Website UI/UX Design" Figma community layout (homepage,
@@ -8,7 +8,13 @@ sign up, log in, account, wishlist, product details, cart, 404).
 
 ```bash
 npm install
-cp .env.example .env.local   # then fill in your Firebase project keys
+cp .env.example .env.local  
+VITE_FIREBASE_API_KEY=AIzaSyAmCCaDqSJ8s7T8w7JkGWSmvC4JcQo92NE
+VITE_FIREBASE_AUTH_DOMAIN=e-commerce-app-77bb0.firebaseapp.com
+VITE_FIREBASE_PROJECT_ID=e-commerce-app-77bb0
+VITE_FIREBASE_STORAGE_BUCKET=e-commerce-app-77bb0.firebasestorage.app
+VITE_FIREBASE_MESSAGING_SENDER_ID=732549395104
+VITE_FIREBASE_APP_ID=1:732549395104:web:f27d34abad17fb60048fc5 
 npm run dev
 ```
 

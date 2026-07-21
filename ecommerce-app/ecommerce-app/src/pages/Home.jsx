@@ -85,8 +85,7 @@ export default function Home() {
           ))}
         </ul>
 
-        {/* Hero banner — inline here rather than its own component since
-            it's only ever used on this one page. */}
+        {/* Hero banner */}
         <div className="relative bg-ink text-white rounded-md overflow-hidden flex items-center justify-between px-8 sm:px-14 py-10 min-h-[340px]">
           <div>
             <div className="flex items-center gap-3 mb-4">
@@ -194,28 +193,29 @@ export default function Home() {
       </section>
 
       {/* Music promo banner */}
-      <section className="py-10">
-        <div className="bg-ink text-white rounded-md flex items-center justify-between px-8 sm:px-14 py-10">
+      <section className="py-16">
+        <div className="bg-ink text-white rounded-md flex items-center justify-between px-8 sm:px-16 py-14 sm:py-20 min-h-[420px]">
           <div>
-            <p className="text-green-600 text-sm font-semibold mb-3">Categories</p>
-            <h2 className="text-2xl sm:text-3xl font-semibold max-w-xs leading-tight">
+            <p className="text-green-600 text-base font-semibold mb-3">Categories</p>
+            <h2 className="text-3xl sm:text-5xl font-semibold max-w-md leading-tight">
               Enhance Your Music Experience
             </h2>
-            <div className="mt-6">
+            <div className="mt-8">
               <CountdownTimer variant="circles" />
             </div>
             <Link
               to={`/product/${speakerProduct.id}`}
-              className="inline-block mt-6 bg-green-600 text-white px-6 py-2.5 rounded text-sm"
+              className="inline-block mt-8 bg-green-600 text-white px-8 py-3 rounded text-base"
             >
-              Buy Now
+              Buy Now!
             </Link>
           </div>
           <img
-            src={speakerProduct.image}
-            alt={speakerProduct.name}
-            className="hidden sm:block max-h-56 object-contain"
-          />
+  src={boombox}
+  alt="Boombox speaker"
+  className="hidden sm:block shrink-0 object-cover"
+  style={{ width: "568px", height: "330px", maxWidth: "100%" }}
+/>
         </div>
       </section>
 

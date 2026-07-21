@@ -1,10 +1,6 @@
 import { useCallback, useState } from "react";
 
-/**
- * Reusable field validators. Both the Sign Up and Log In forms compose
- * their field rules from these — neither screen writes its own
- * validation logic, they just pick which rules apply to which field.
- */
+
 export const validators = {
   required:
     (label = "This field") =>
@@ -22,15 +18,6 @@ export const validators = {
     value === allValues[otherField] ? null : `${label} must match.`,
 };
 
-/**
- * useForm — shared form state + validation engine.
- *
- * `schema` is a map of fieldName -> array of validator functions, each
- * of shape (value, allValues) => errorString | null. The Sign Up and
- * Log In screens each pass their own schema built from the shared
- * `validators` above, but the state management and validation runtime
- * here is written once.
- */
 export function useForm(initialValues, schema, onSubmit) {
   const [values, setValues] = useState(initialValues);
   const [errors, setErrors] = useState({});

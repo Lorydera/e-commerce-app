@@ -4,6 +4,5 @@ export const categories = [
   { name: "SmartWatch", icon: "watch" },
   { name: "Camera", icon: "camera" },
   { name: "Headphones", icon: "headphones" },
-  { name: "Audio", icon: "audio" },
   { name: "Gaming", icon: "gaming" },
 ];

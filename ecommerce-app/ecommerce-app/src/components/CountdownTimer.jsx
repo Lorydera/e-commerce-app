@@ -1,9 +1,5 @@
 import { useEffect, useState } from "react";
 
-// Counts down to a fixed target so sections that display it read as a
-// live countdown rather than static numbers. Reused with two visual
-// treatments (text labels for Flash Sales, filled circles for the
-// music promo banner) so the timing logic only lives here once.
 function getTimeLeft(target) {
   const diff = Math.max(0, target.getTime() - Date.now());
   const days = Math.floor(diff / (1000 * 60 * 60 * 24));

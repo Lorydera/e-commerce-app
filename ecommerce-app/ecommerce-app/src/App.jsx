@@ -31,8 +31,6 @@ export default function App() {
           <Route path="/signup" element={<SignUp />} />
           <Route path="/login" element={<Login />} />
           <Route path="/product/:id" element={<ProductDetails />} />
-          {/* Wishlist, Cart, and Account are exported already wrapped in
-              withAuth, so no route-level guard duplication is needed here. */}
           <Route path="/wishlist" element={<Wishlist />} />
           <Route path="/cart" element={<Cart />} />
           <Route path="/account" element={<Account />} />

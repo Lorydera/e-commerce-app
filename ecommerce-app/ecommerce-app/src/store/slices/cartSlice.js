@@ -3,7 +3,7 @@ import { createSlice } from "@reduxjs/toolkit";
 const cartSlice = createSlice({
   name: "cart",
   initialState: {
-    items: [], // { id, name, price, image, qty }
+    items: [], 
   },
   reducers: {
     addToCart(state, action) {

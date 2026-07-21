@@ -18,8 +18,7 @@ function Account() {
 
       <div className="space-y-3">
         {sections.map((section) => (
-          // Same shared Toggle component that powers the wishlist heart,
-          // here driving each section's expanded/collapsed state.
+
           <Toggle
             key={section.title}
             render={(open, toggle) => (

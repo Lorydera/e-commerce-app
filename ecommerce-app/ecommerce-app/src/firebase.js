@@ -1,6 +1,3 @@
-// Central Firebase initialization. All auth calls in the app go through
-// src/hooks/useAuth.js, which is the ONLY place that imports these methods
-// directly — components never touch Firebase themselves.
 import { initializeApp } from "firebase/app";
 import { getAuth } from "firebase/auth";
 

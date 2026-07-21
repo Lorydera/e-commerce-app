@@ -12,6 +12,11 @@ import cooler from "../assets/images/cooler.png";
 import bookshelf from "../assets/images/bookshelf.png";
 import speaker from "../assets/images/speaker.png";
 import boombox from "../assets/images/boombox.png";
+import car from "../assets/images/car.png";
+import cleats from "../assets/images/cleats.png";
+import shooter from "../assets/images/shooter.png";
+import jacket from "../assets/images/jacket.png";
+
 
 export const products = [
   {
@@ -22,7 +27,6 @@ export const products = [
     reviews: 150,
     inStock: true,
     flashSale: true,
-    explore: true,
     category: "Gaming",
     colors: ["#DB4444", "#1E429F"],
     sizes: ["XS", "S", "M", "L", "XL"],
@@ -39,7 +43,6 @@ export const products = [
     rating: 4,
     reviews: 75,
     flashSale: true,
-    explore: true,
     category: "Accessories",
     colors: ["#1E429F", "#0D0D0D"],
     image: keyboard,
@@ -55,7 +58,6 @@ export const products = [
     rating: 5,
     reviews: 99,
     flashSale: true,
-    explore: true,
     category: "Monitors",
     colors: ["#0D0D0D", "#6B7280"],
     image: monitor,
@@ -71,7 +73,6 @@ export const products = [
     rating: 4.5,
     reviews: 99,
     flashSale: true,
-    explore: true,
     category: "Furniture",
     colors: ["#6B7280", "#DB4444"],
     image: chair,
@@ -185,5 +186,55 @@ export const products = [
     category: "Audio",
     image: speaker,
     description: "A portable Bluetooth boombox speaker with deep bass, a rugged build, and up to 24 hours of playback.",
+  },
+  {
+    id: "p14",
+    name: "Kids Electric Car",
+    price: 960,
+    rating: 5,
+    reviews: 65,
+    isNew: true,
+    explore: true,
+    category: "Toys",
+    colors: ["#0D0D0D", "#DB4444"],
+    image: car,
+    description: "A ride-on electric car for kids with working headlights and a rechargeable battery pack.",
+  },
+  {
+    id: "p15",
+    name: "Jr. Zoom Soccer Cleats",
+    price: 1160,
+    rating: 5,
+    reviews: 35,
+    explore: true,
+    category: "Sportswear",
+    colors: ["#EAB308", "#DB4444"],
+    image: cleats,
+    description: "Lightweight junior soccer cleats with a molded traction sole for firm-ground play.",
+  },
+  {
+    id: "p16",
+    name: "GPTI Shooter USB Gamepad",
+    price: 660,
+    rating: 5,
+    reviews: 55,
+    isNew: true,
+    explore: true,
+    category: "Gaming",
+    colors: ["#0D0D0D", "#DB4444"],
+    image: shooter,
+    description: "A wired USB gamepad with responsive triggers and textured grips for extended play sessions.",
+  },
+  {
+    id: "p17",
+    name: "Quilted Satin Jacket",
+    price: 660,
+    rating: 5,
+    reviews: 55,
+    explore: true,
+    category: "Fashion",
+    colors: ["#134E4A", "#DB4444"],
+    image: jacket,
+    description: "A quilted satin jacket with a ribbed collar and zip front, built for cool-weather layering.",
   },
 ];
